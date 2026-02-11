@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TWISTED by Emily | Studio Noir</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        /* CSS Reset & Variables */
+        :root {
+            --bg-dark: #121212;
+            --surface: #1E1E1E;
+            --text-light: #F5F5F5;
+            --accent: #D4A373; /* Muted copper/camel */
+            --font-serif: 'Playfair Display', serif;
+            --font-sans: 'Montserrat', sans-serif;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background-color: var(--bg-dark); color: var(--text-light); font-family: var(--font-sans); -webkit-font-smoothing: antialiased; line-height: 1.6; }
+        a { text-decoration: none; color: inherit; transition: color 0.3s ease; }
+        a:hover { color: var(--accent); }
+        
+        /* Navigation */
+        nav { display: flex; justify-content: space-between; align-items: center; padding: 1.5rem 5%; border-bottom: 1px solid rgba(255,255,255,0.1); }
+        .logo { font-family: var(--font-serif); font-size: 1.8rem; font-weight: 700; letter-spacing: 2px; }
+        .logo span { font-family: var(--font-sans); font-size: 0.7rem; letter-spacing: 3px; font-weight: 300; color: var(--accent); display: block; margin-top: -5px;}
+        .nav-links { display: flex; gap: 2.5rem; font-size: 0.75rem; letter-spacing: 2px; text-transform: uppercase; font-weight: 400; }
+
+        /* Hero Split */
+        .hero-split { display: flex; height: 85vh; }
+        .hero-text { flex: 1; display: flex; flex-direction: column; justify-content: center; padding: 0 5%; }
+        .hero-text h1 { font-family: var(--font-serif); font-size: 4.5rem; line-height: 1; margin-bottom: 1.5rem; }
+        .hero-text h1 em { color: var(--accent); font-style: italic; }
+        .hero-text p { font-size: 1rem; font-weight: 300; max-width: 400px; margin-bottom: 2rem; color: #BBB; line-height: 1.8; }
+        .hero-image { flex: 1.2; background: url('https://images.unsplash.com/photo-1618219908412-a29a1bb7b86e?q=80&w=2000&auto=format&fit=crop') center/cover; }
+        
+        .btn-primary { display: inline-block; background-color: var(--accent); color: var(--bg-dark); padding: 16px 35px; text-transform: uppercase; letter-spacing: 2px; font-size: 0.75rem; font-weight: 600; border: 1px solid var(--accent); transition: all 0.3s ease; }
+        .btn-primary:hover { background-color: transparent; color: var(--accent); }
+
+        /* Asymmetrical Grid */
+        .collection { padding: 100px 5%; }
+        .section-header { text-align: center; margin-bottom: 80px; }
+        .section-header h2 { font-family: var(--font-serif); font-size: 2.5rem; letter-spacing: 1px; }
+        .section-header p { font-size: 0.85rem; text-transform: uppercase; letter-spacing: 3px; color: var(--accent); margin-top: 10px; }
+        
+        .grid-noir { display: grid; grid-template-columns: repeat(2, 1fr); gap: 60px; align-items: center; }
+        .grid-item { position: relative; }
+        .grid-item img { width: 100%; height: 600px; object-fit: cover; filter: brightness(0.8); transition: filter 0.4s ease; }
+        .grid-item:hover img { filter: brightness(1); }
+        .grid-item:nth-child(even) { margin-top: 100px; } /* Creates the staggered gallery look */
+        
+        .item-details { padding-top: 20px; }
+        .item-details h3 { font-family: var(--font-serif); font-size: 1.8rem; margin-bottom: 5px; }
+        .item-details .price { color: var(--accent); font-weight: 600; letter-spacing: 1px; }
+
+        /* Footer */
+        footer { padding: 80px 5% 40px; background-color: var(--surface); text-align: center; border-top: 1px solid rgba(255,255,255,0.05); }
+        .footer-logo { font-family: var(--font-serif); font-size: 2rem; margin-bottom: 20px; }
+        .footer-logo span { color: var(--accent); }
+        
+        /* Mobile Responsive */
+        @media (max-width: 900px) {
+            .hero-split { flex-direction: column-reverse; height: auto; }
+            .hero-image { height: 50vh; width: 100%; }
+            .hero-text { padding: 60px 5%; text-align: center; align-items: center; }
+            .nav-links { display: none; }
+            .grid-noir { grid-template-columns: 1fr; gap: 40px; }
+            .grid-item:nth-child(even) { margin-top: 0; }
+            .grid-item img { height: 400px; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">TWISTED <span>BY EMILY</span></div>
+        <div class="nav-links">
+            <!-- <a href="#">The Drops</a>
+            <a href="#">The Nexus Basket</a>
+            <a href="#">Studio Archive</a>
+            <a href="#">Cart (0)</a> -->
+        </div>
+    </nav>
+
+    <header class="hero-split">
+        <div class="hero-text">
+            <h1>The Tension<br><em>Is Building.</em></h1>
+            <p>We are engineering a new era of fiber architecture. The Twisted Studio opens soon. Join the Inner Circle for early access.</p>            <!-- <div>
+                <a href="#" class="btn-primary">Shop The Nexus Basket</a>
+            </div> -->
+        </div>
+        <!-- <div class="hero-image"></div> -->
+    </header>
+
+    <!-- <section class="collection">
+        <div class="section-header">
+            <h2>The Inaugural Drop</h2>
+            <p>Engineered For The Space</p>
+        </div>
+        <div class="grid-noir">
+            <div class="grid-item">
+                <img src="https://images.unsplash.com/photo-1616486029423-aaa4789e8c9a?q=80&w=800&auto=format&fit=crop" alt="The Nexus Bed Basket">
+                <div class="item-details">
+                    <h3>The Bed Basket</h3>
+                    <p class="price">$185.00</p>
+                </div>
+            </div>
+            <div class="grid-item">
+                <img src="https://images.unsplash.com/photo-1585128792020-803d29415281?q=80&w=800&auto=format&fit=crop" alt="The Apex Throw">
+                <div class="item-details">
+                    <h3>The Apex Throw</h3>
+                    <p class="price">$240.00</p>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <footer>
+        <div class="footer-logo">TWISTED <span>BY EMILY</span></div>
+        <p style="color: #888; font-size: 0.85rem; max-width: 400px; margin: 0 auto 30px;">Don't get it twisted. This isn't your grandmother’s crochet. Join the inner circle.</p>
+        <div style="font-size: 0.75rem; letter-spacing: 2px; text-transform: uppercase;">
+            <a href="#" style="margin: 0 10px;">Instagram</a>
+            <a href="#" style="margin: 0 10px;">TikTok</a>
+            <a href="#" style="margin: 0 10px;">Contact</a>
+        </div>
+    </footer>
+
+</body>
+</html>
